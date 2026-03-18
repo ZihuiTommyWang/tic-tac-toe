@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tic-Tac-Toe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Tic-Tac-Toe</h1>
+    
+    <div class="controls">
+      <div class="control-group">
+        <label>Mode:</label>
+        <div class="toggle-group">
+          <button id="vsAI" class="toggle-btn active">vs AI</button>
+          <button id="vs2P" class="toggle-btn">2 Players</button>
+        </div>
+      </div>
+      <div class="control-group" id="sideGroup">
+        <label>Play as:</label>
+        <div class="toggle-group">
+          <button class="toggle-btn side active" data-side="X">X (first)</button>
+          <button class="toggle-btn side" data-side="O">O (second)</button>
+        </div>
+      </div>
+      <div class="control-group" id="difficultyGroup">
+        <label>Difficulty:</label>
+        <div class="toggle-group">
+          <button class="toggle-btn difficulty" data-level="easy">Easy</button>
+          <button class="toggle-btn difficulty active" data-level="medium">Medium</button>
+          <button class="toggle-btn difficulty" data-level="hard">Hard</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="scoreboard">
+      <div class="score x-score">
+        <span class="score-label">X</span>
+        <span id="xWins" class="score-value">0</span>
+      </div>
+      <div class="score draw-score">
+        <span class="score-label">Draws</span>
+        <span id="draws" class="score-value">0</span>
+      </div>
+      <div class="score o-score">
+        <span class="score-label">O</span>
+        <span id="oWins" class="score-value">0</span>
+      </div>
+    </div>
+
+    <p id="status" class="status">Your turn (X)</p>
+    
+    <div id="board" class="board">
+      <div class="cell" data-index="0"></div>
+      <div class="cell" data-index="1"></div>
+      <div class="cell" data-index="2"></div>
+      <div class="cell" data-index="3"></div>
+      <div class="cell" data-index="4"></div>
+      <div class="cell" data-index="5"></div>
+      <div class="cell" data-index="6"></div>
+      <div class="cell" data-index="7"></div>
+      <div class="cell" data-index="8"></div>
+    </div>
+    
+    <div class="keyboard-hint">Use keys 1-9 to play</div>
+    
+    <div class="button-row">
+      <button id="restart" class="btn">New Game</button>
+      <button id="resetScore" class="btn secondary">Reset Score</button>
+    </div>
+  </div>
+  
+  <canvas id="confetti"></canvas>
+  <script src="script.js"></script>
+</body>
+</html>
